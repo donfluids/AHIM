@@ -53,6 +53,35 @@ adding the video to the **Sunday Service** playlist as usual.
   Anything that opens with "Sunday Service" in any of its various spellings
   becomes "Sunday Service".
 
+## Saved designs
+
+The site has two finished looks. Whichever is in `index.html` on `main` is the
+one that is live; the others are kept on their own branches, untouched by the
+weekly video refresh.
+
+| Branch | Look |
+| --- | --- |
+| `design-classic` | Navy, cream and gold with serif headings: the design live since August 2026. |
+| `design-jesus-reigns` | Black, gold and warm white with square edges, large condensed headings and Malayalam alongside English. |
+| `classic-revised-mockup` | The classic design with tidier Service Times, Highlights, Watch and Ministries sections. A mockup, not yet used. |
+
+To switch, copy that branch's `index.html` onto `main`, then refresh the videos
+so the new page shows the latest services, and push:
+
+```sh
+git checkout main
+git checkout design-jesus-reigns -- index.html
+python3 scripts/refresh_videos.py
+git add index.html assets/videos
+git commit -m "Switch to the Jesus Reigns design"
+git push origin main
+```
+
+Each design keeps the video markers that `refresh_videos.py` writes to, so the
+weekly refresh carries on with either one. Content edits made on `main` (new
+events, changed times) are not copied to the saved branches, so check the
+switched-in page for anything that has changed since it was saved.
+
 ## Deploying with GitHub Pages (free)
 
 This repo includes `.github/workflows/deploy-pages.yml`, which publishes the
