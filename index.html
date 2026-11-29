@@ -6,7 +6,7 @@
 <title>Aron HaBrit International Ministries | Jesus Reigns Worship Center, Laurel MD</title>
 <meta name="description" content="Aron HaBrit International Ministries (AHIM), Jesus Reigns Worship Center in Laurel, Maryland. Services in Malayalam and English with songs in Tamil and Hindi. Sunday worship at 10:00 AM.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube.com https://www.google.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'self'; form-action 'none'; object-src 'none'">
-<meta name="theme-color" content="#16213a">
+<meta name="theme-color" content="#0f0f0f">
 
 <!-- Social sharing previews. Update these URLs if the site moves to a custom domain. -->
 <meta property="og:type" content="website">
@@ -60,713 +60,373 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wdth,wght@75..125,100..800&family=Newsreader:ital,opsz,wght@1,6..72,400..600&display=swap" rel="stylesheet">
 <style>
+  /* "Jesus Reigns" design: square edges, black, gold and warm white. */
   :root {
-    --navy: #1c2a44;
-    --navy-dark: #16213a;
-    --gold: #b98a2e;        /* decorative accents and text on dark backgrounds */
-    --gold-dark: #8a6415;   /* text and button fills on light backgrounds (WCAG AA) */
-    --bg: #ffffff;
-    --bg-alt: #f6f5f1;
-    --ink: #23282f;
-    --ink-soft: #55606e;
-    --line: #e5e3dc;
-    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-    --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --ink: #0f0f0f;
+    --paper: #f3efe6;
+    --white: #ffffff;
+    --gold: #c8a04a;
+    --gold-deep: #7d5f12;
+    --soft: #5b574e;
+    --rule: rgba(15, 15, 15, 0.16);
+    --display: "Anek Malayalam", "Helvetica Neue", Arial, sans-serif;
+    --scripture: "Newsreader", Georgia, serif;
+    --edge: clamp(20px, 4.5vw, 64px);
   }
-
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-padding-top: 84px; }
-
+  html { -webkit-text-size-adjust: 100%; }
   body {
-    font-family: var(--font-body);
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.65;
+    font-family: var(--display); font-stretch: 100%; font-weight: 400;
+    font-size: 17px; line-height: 1.55; color: var(--ink); background: var(--white);
     -webkit-font-smoothing: antialiased;
   }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { padding-inline: var(--edge); }
 
-  img { max-width: 100%; display: block; }
-  a { color: inherit; }
+  /* Type */
+  .huge {
+    font-weight: 800; font-stretch: 82%; letter-spacing: -0.025em;
+    line-height: 0.86; text-transform: uppercase;
+  }
+  h2.title {
+    font-weight: 800; font-stretch: 82%; letter-spacing: -0.02em; text-transform: uppercase;
+    font-size: clamp(2.6rem, 6.4vw, 5.6rem); line-height: 0.9;
+  }
+  .lead { font-size: clamp(1.5rem, 2.7vw, 2.35rem); line-height: 1.22; font-weight: 500; letter-spacing: -0.012em; }
+  .label { font-size: 0.95rem; font-weight: 600; color: var(--soft); }
+  .scripture { font-family: var(--scripture); font-style: italic; }
 
-  .container { width: min(1060px, 90%); margin-inline: auto; }
-
-  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
-
-  /* ---------- Header ---------- */
-  header {
-    position: sticky; top: 0; z-index: 50;
-    background: var(--navy-dark);
-  }
-  .nav {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1rem 0;
-  }
-  .brand {
-    text-decoration: none; color: #fff; line-height: 1.3;
-    display: flex; align-items: center; gap: 0.7rem;
-  }
-  .brand img { width: 48px; height: 48px; flex: none; }
-  .brand strong {
-    display: block; font-family: var(--font-display);
-    font-size: 1.35rem; font-weight: 600; line-height: 1.15;
-  }
-  .brand span { display: block; font-size: 0.73rem; letter-spacing: 0.02em; color: #a9b3c6; }
-  .brand strong .brand-long { display: inline; font-size: inherit; letter-spacing: inherit; color: inherit; }
-  .brand .brand-center { display: inline; font-size: 0.8rem; color: #becbe0; }
-  .brand .brand-place { display: inline; font-size: 0.73rem; color: #a9b3c6; }
-  nav.links { display: flex; align-items: center; gap: 1.6rem; }
-  nav.links a {
-    color: #ccd3e0; text-decoration: none; font-size: 0.88rem; font-weight: 500;
-  }
-  nav.links a:hover { color: #fff; }
+  /* Buttons: square, solid */
   .btn {
-    display: inline-block;
-    padding: 0.7rem 1.4rem; border-radius: 8px;
-    font-weight: 600; font-size: 0.9rem; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 0.7em;
+    padding: 0.95em 1.4em 0.8em; font-weight: 700; font-size: 1rem; line-height: 1;
+    border: 2px solid currentColor;
   }
-  .btn-gold { background: var(--gold-dark); color: #fff; }
-  .btn-gold:hover { background: #705110; }
-  .btn-live { padding: 0.5rem 1.1rem; font-size: 0.84rem; }
-  nav.links a.btn-gold { color: #fff; }
-  .nav-toggle {
-    display: none; background: none; border: 0; color: #fff;
-    font-size: 1.5rem; cursor: pointer; line-height: 1;
-  }
+  .btn.solid-white { background: var(--white); color: var(--ink); border-color: var(--white); }
+  .btn.solid-ink { background: var(--ink); color: var(--white); border-color: var(--ink); }
+  .btn.solid-gold { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .btn svg { width: 1em; height: 1em; margin-top: -0.15em; }
 
-  /* ---------- Hero ---------- */
+  /* Header sits on the photo */
+  header {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 5; color: var(--white);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px var(--edge);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.15rem; line-height: 1.1; }
+  .brand img { width: 46px; height: 46px; }
+  .brand small { display: block; font-weight: 400; font-size: 0.82rem; opacity: 0.8; }
+  header nav .links { display: flex; gap: 2.2rem; }
+  header nav { display: flex; align-items: center; gap: 2.2rem; font-weight: 600; font-size: 1rem; }
+  header nav .btn { padding: 0.75em 1.1em 0.6em; font-size: 0.95rem; }
+  .menu { display: none; background: none; border: 0; color: inherit; font: inherit; font-weight: 700; cursor: pointer; padding: 0.5rem 0; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+  /* Hero */
   .hero {
-    position: relative; overflow: hidden;
-    background: var(--navy);
-    color: #fff;
-    padding: 6.5rem 0 5.5rem;
+    position: relative; min-height: 100vh; min-height: 100svh; color: var(--white);
+    display: flex; align-items: flex-end; background: var(--ink); overflow: hidden;
   }
-  .hero-media { position: absolute; inset: 0; z-index: 0; }
-  .hero-media img {
-    position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; object-position: center 30%;
-    will-change: transform, opacity;
-  }
-  .hero-media .frame-a { animation: drift-a 30s ease-in-out infinite alternate, fade-a 44s ease-in-out infinite; }
-  .hero-media .frame-b { opacity: 0; animation: drift-b 30s ease-in-out infinite alternate, fade-b 44s ease-in-out infinite; }
-  @keyframes drift-a {
-    from { transform: scale(1.02); }
-    to   { transform: scale(1.1) translate(-1.5%, -2%); }
-  }
-  @keyframes drift-b {
-    from { transform: scale(1.1) translate(1.5%, -1.5%); }
-    to   { transform: scale(1.02); }
-  }
-  @keyframes fade-a {
-    0%, 42% { opacity: 1; } 50%, 92% { opacity: 0; } 100% { opacity: 1; }
-  }
-  @keyframes fade-b {
-    0%, 42% { opacity: 0; } 50%, 92% { opacity: 1; } 100% { opacity: 0; }
-  }
-  /* Darkening veil so the verse stays legible over the photo */
-  .hero::before {
-    content: ""; position: absolute; inset: 0; z-index: 1;
-    background:
-      linear-gradient(100deg, rgba(16, 24, 43, 0.86) 0%, rgba(17, 26, 46, 0.72) 42%, rgba(19, 29, 50, 0.40) 100%),
-      linear-gradient(to bottom, rgba(15, 23, 40, 0.38), rgba(15, 23, 40, 0.22));
-  }
-  .hero .container { position: relative; z-index: 2; }
-  @media (prefers-reduced-motion: reduce) {
-    .hero-media img { animation: none; }
-    .hero-media .frame-b { display: none; }
-    .js .reveal { opacity: 1; transform: none; transition: none; }
-    .about-collage > div img, .event .flyer img { transition: none; }
-  }
-  .hero h1 {
-    font-style: italic; font-weight: 500;
-    font-size: clamp(2.3rem, 5.2vw, 3.9rem);
-    line-height: 1.14; letter-spacing: -0.02em;
-    max-width: 820px;
-  }
-  .verse-ref {
-    margin-top: 0.9rem; font-size: 0.78rem; letter-spacing: 0.12em;
-    text-transform: uppercase; color: #a9b3c6;
-  }
-  .hero .sub {
-    margin-top: 1.8rem; max-width: 540px;
-    color: #c3cbda; font-size: 1.02rem;
-  }
-  .hero-ctas { margin-top: 2.2rem; display: flex; gap: 0.9rem; flex-wrap: wrap; }
-  .btn-outline { border: 1px solid rgba(255, 255, 255, 0.45); color: #fff; }
-  .btn-outline:hover { border-color: #fff; }
-  .hero-meta {
-    margin-top: 4rem;
-    display: flex; gap: 3.5rem; flex-wrap: wrap;
-    color: #a9b3c6; font-size: 0.84rem;
-  }
-  .hero-meta strong { color: #fff; display: block; font-size: 0.97rem; font-weight: 600; }
-
-  /* ---------- Scroll reveal ----------
-     Elements start visible; the .js class (set by script) hides them so the
-     page is never blank if JavaScript fails to run. */
-  .js .reveal { opacity: 0; transform: translateY(14px); }
-  .js .reveal.in { opacity: 1; transform: none; }
-  .js .reveal { transition: opacity .55s ease, transform .55s ease; }
-
-  /* Gentle hover motion, pointer devices only */
-  @media (hover: hover) {
-    .about-collage > div img,
-    .event .flyer img { transition: transform .35s ease; }
-    .about-collage > div:hover img,
-    .event .flyer:hover img { transform: scale(1.03); }
-  }
-
-  /* ---------- Recent services ---------- */
-  .recent {
-    margin-top: 2.2rem;
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem;
-  }
-  .vcard {
-    display: block; width: 100%; padding: 0; text-align: left;
-    background: none; border: 0; color: inherit; cursor: pointer; font: inherit;
-  }
-  .vthumb {
-    display: block;                 /* aspect-ratio has no effect on an inline box */
-    position: relative; border-radius: 10px; overflow: hidden;
-    aspect-ratio: 16 / 9; background: var(--navy-dark);
-  }
-  .vcard .vtitle, .vcard time { display: block; }
-  .vthumb img { width: 100%; height: 100%; object-fit: cover; }
-  .vplay {
-    position: absolute; inset: 0; display: grid; place-items: center;
-    background: rgba(14, 21, 38, 0.28); transition: background .25s ease;
-  }
-  .vcard:hover .vplay, .vcard:focus-visible .vplay { background: rgba(14, 21, 38, 0.12); }
-  .vplay span {
-    width: 46px; height: 46px; border-radius: 50%;
-    background: rgba(255, 255, 255, 0.92);
-    display: grid; place-items: center;
-    transition: transform .25s ease;
-  }
-  .vcard:hover .vplay span { transform: scale(1.08); }
-  .vplay svg { width: 16px; height: 16px; fill: var(--navy-dark); margin-left: 3px; }
-  .vcard .vtitle {
-    margin-top: 0.6rem; font-family: var(--font-body);
-    font-size: 0.88rem; font-weight: 600; color: #fff; line-height: 1.3;
-  }
-  .vcard time { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: #a9b3c6; }
-  .vcard iframe { width: 100%; height: 100%; border: 0; position: absolute; inset: 0; }
-
-  /* ---------- Sections ---------- */
-  section { padding: 5.5rem 0; }
-  .band-alt { background: var(--bg-alt); }
-  .section-title {
-    font-weight: 600;
-    font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-    line-height: 1.15;
-  }
-  .section-intro { color: var(--ink-soft); max-width: 600px; margin-top: 1rem; }
-  .section-intro + .section-intro { margin-top: 0.8rem; }
-
-  /* ---------- About ---------- */
-  .about-grid {
-    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 4rem;
-    align-items: start;
-  }
-  .name-card {
-    background: var(--bg-alt);
-    border-radius: 12px; padding: 2rem 2.2rem;
-  }
-  .name-card h3 { font-size: 1.3rem; font-weight: 600; }
-  .name-card p { margin-top: 0.7rem; color: var(--ink-soft); font-size: 0.93rem; }
-  .name-card .verse {
-    margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line);
-    font-family: var(--font-display); font-style: italic; font-size: 1.05rem;
-    color: var(--navy);
-  }
-  .name-card .verse span {
-    display: block; margin-top: 0.4rem;
-    font-family: var(--font-body); font-style: normal;
-    font-size: 0.75rem; color: var(--ink-soft);
-  }
-
-  .about-collage {
-    margin-top: 3.5rem;
-    display: grid; grid-template-columns: 1.55fr 1fr;
-    grid-template-rows: 232px 232px; gap: 1.1rem;
-  }
-  .about-collage > div { position: relative; border-radius: 12px; overflow: hidden; }
-  .about-collage .collage-main { grid-row: 1 / 3; }
-  .about-collage img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
-  .collage-cap {
-    position: absolute; left: 0; right: 0; bottom: 0;
-    padding: 2.6rem 1.1rem 0.8rem;
-    background: linear-gradient(to top, rgba(16, 24, 42, 0.82) 40%, transparent);
-    color: #fff; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.01em;
-  }
-
-  /* ---------- Photo band ---------- */
-  .photo-band {
-    position: relative;
-    background: var(--navy) url("assets/band.jpg") center 25% / cover no-repeat;
-    color: #fff; text-align: center;
-    padding: 6.5rem 0;
-  }
-  .photo-band::before {
+  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 28%; }
+  .hero::after {
     content: ""; position: absolute; inset: 0;
-    background:
-      linear-gradient(to bottom, rgba(16, 24, 42, 0.78), rgba(16, 24, 42, 0.62));
+    background: linear-gradient(to top, rgba(8, 8, 8, 0.92) 0%, rgba(8, 8, 8, 0.55) 38%, rgba(8, 8, 8, 0.18) 62%, rgba(8, 8, 8, 0.5) 100%);
   }
-  .photo-band .container { position: relative; z-index: 1; }
-  .photo-band h2 {
-    font-style: italic; font-weight: 500;
-    font-size: clamp(1.9rem, 3.8vw, 2.8rem);
-    letter-spacing: -0.01em;
+  .hero-inner {
+    position: relative; z-index: 2; width: 100%;
+    display: grid; grid-template-columns: 1fr minmax(280px, 380px); gap: 3rem; align-items: end;
+    padding: 0 var(--edge) clamp(28px, 4vw, 52px);
   }
-  .photo-band p { margin-top: 0.9rem; color: #ccd3e0; font-size: 0.98rem; }
-  .photo-band .btn { margin-top: 1.8rem; }
+  .hero h1 { font-size: clamp(4.6rem, 15.5vw, 15rem); }
+  .hero .ml { margin-top: 0.4rem; font-size: clamp(1.3rem, 2.4vw, 2.1rem); font-weight: 500; color: var(--gold); line-height: 1.3; }
+  .hero-side p { font-size: 1.12rem; line-height: 1.45; }
+  .hero-side .btns { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: 0.7rem; }
 
-  /* ---------- Pastor ---------- */
-  .pastor-grid {
-    display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 4rem;
-    align-items: center;
-  }
-  .pastor-photo {
-    border-radius: 12px; overflow: hidden;
-    aspect-ratio: 4 / 5; background: var(--navy);
-  }
-  .pastor-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-  .pastor-name {
-    font-family: var(--font-display); font-size: 1.35rem; font-weight: 600;
-    color: var(--navy); margin-top: 1.5rem;
-  }
-  .pastor-role { font-size: 0.85rem; color: var(--gold-dark); font-weight: 600; }
+  /* This week: a gold bar of facts */
+  .facts { background: var(--gold); display: grid; grid-template-columns: repeat(4, 1fr); }
+  .facts > * { padding: 1.5rem var(--edge) 1.3rem; border-left: 2px solid var(--ink); }
+  .facts > *:first-child { border-left: 0; }
+  .facts b { display: block; font-weight: 800; font-stretch: 82%; font-size: clamp(1.5rem, 2.3vw, 2.1rem); line-height: 1; text-transform: uppercase; letter-spacing: -0.01em; }
+  .facts span { display: block; margin-top: 0.35rem; font-weight: 500; font-size: 1rem; }
 
-  /* ---------- Schedule ---------- */
-  .schedule { margin-top: 3rem; border-top: 1px solid var(--line); }
-  .schedule-row {
-    display: grid; grid-template-columns: 170px 1fr auto;
-    gap: 2rem; align-items: baseline;
-    padding: 1.5rem 0; border-bottom: 1px solid var(--line);
-  }
-  .schedule-day {
-    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--gold-dark);
-  }
-  .schedule-name {
-    font-family: var(--font-display); font-size: 1.3rem; font-weight: 600;
-    color: var(--navy);
-  }
-  .schedule-note { margin-top: 0.25rem; font-size: 0.88rem; color: var(--ink-soft); }
-  .schedule-time {
-    font-weight: 600; font-size: 1rem; color: var(--navy); white-space: nowrap;
-  }
-  .schedule-row.main .schedule-name { font-size: 1.55rem; }
-  .schedule-foot { margin-top: 1.6rem; color: var(--ink-soft); font-size: 0.9rem; }
-  .schedule-foot a { color: var(--gold-dark); font-weight: 600; }
+  /* About */
+  .about { background: var(--paper); padding: clamp(64px, 9vw, 130px) 0 clamp(56px, 7vw, 100px); }
+  .about-grid { display: grid; grid-template-columns: 0.32fr 1fr; gap: 3rem; }
+  .about .cols { margin-top: 3.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1050px; }
+  .about .cols p { color: #2a2823; }
+  .about .cols .scripture { margin-top: 1rem; font-size: 1.35rem; line-height: 1.35; color: var(--ink); }
+  .about .cols cite { display: block; margin-top: 0.3rem; font-style: normal; font-size: 0.9rem; color: var(--soft); }
 
-  /* ---------- Events ---------- */
-  .event-grid {
-    margin-top: 3rem;
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.8rem;
+  /* Square photo tiles, edge to edge */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--ink); }
+  .tile { position: relative; aspect-ratio: 1; overflow: hidden; }
+  .tile img { width: 100%; height: 100%; object-fit: cover; }
+  .tile figcaption {
+    position: absolute; left: 0; bottom: 0; background: var(--ink); color: var(--white);
+    padding: 0.55rem 0.9rem 0.4rem; font-weight: 600; font-size: 0.92rem; line-height: 1.2;
   }
-  .event { min-width: 0; }
-  .event a.flyer {
-    display: block; border-radius: 12px; overflow: hidden;
-    aspect-ratio: 4 / 5; background: var(--navy);
-  }
-  .event img {
-    width: 100%; height: 100%; object-fit: cover; object-position: top;
-  }
-  .event a.flyer:hover img { opacity: 0.88; }
-  .event .date {
-    margin-top: 1rem; font-size: 0.73rem; font-weight: 600;
-    letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-dark);
-  }
-  .event h3 { font-size: 1.15rem; font-weight: 600; margin-top: 0.3rem; color: var(--navy); }
-  .event p { margin-top: 0.4rem; font-size: 0.86rem; color: var(--ink-soft); }
 
-  /* ---------- Watch ---------- */
-  .watch { background: var(--navy-dark); color: #fff; }
-  .watch .section-intro { color: #c3cbda; }
-  .watch-grid {
-    margin-top: 3rem;
-    display: grid; grid-template-columns: 1.6fr 1fr; gap: 3rem; align-items: center;
-  }
-  .video-frame {
-    position: relative; border-radius: 12px; overflow: hidden;
-    aspect-ratio: 16 / 9;
-  }
+  /* Verse of the year */
+  .verse { background: var(--ink); color: var(--white); padding: clamp(72px, 10vw, 150px) 0; }
+  .verse blockquote { font-family: var(--scripture); font-style: italic; font-weight: 400; font-size: clamp(2.2rem, 6vw, 5.4rem); line-height: 1.06; letter-spacing: -0.015em; max-width: 19ch; }
+  .verse p { margin-top: 2rem; color: var(--gold); font-weight: 600; }
+
+  /* Pastor: photo fills one half */
+  .pastor { display: grid; grid-template-columns: 1fr 1fr; background: var(--paper); }
+  .pastor .photo { min-height: 640px; position: relative; }
+  .pastor .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 12%; }
+  .pastor .text { padding: clamp(48px, 7vw, 110px) var(--edge); align-self: center; max-width: 640px; }
+  .pastor h2 { font-weight: 800; font-stretch: 82%; text-transform: uppercase; letter-spacing: -0.02em; font-size: clamp(2.4rem, 4.6vw, 4.2rem); line-height: 0.92; margin-top: 0.9rem; }
+  .pastor .role { margin-top: 0.6rem; font-weight: 600; color: var(--gold-deep); }
+  .pastor p.body { margin-top: 1.3rem; color: #2a2823; }
+
+  /* Gatherings: a timetable */
+  .times { padding: clamp(64px, 9vw, 130px) 0; }
+  .timetable { margin-top: 3rem; border-top: 3px solid var(--ink); }
+  .day { display: grid; grid-template-columns: 0.32fr 1fr; gap: 3rem; border-bottom: 3px solid var(--ink); }
+  .day > h3 { padding-top: 1.45rem; font-weight: 800; font-stretch: 82%; text-transform: uppercase; font-size: 1.9rem; line-height: 1; letter-spacing: -0.01em; }
+  .slot { display: grid; grid-template-columns: 14.5rem 1fr; gap: 1.5rem; align-items: baseline; padding: 1.3rem 0 1.1rem; }
+  .slot + .slot { border-top: 1px solid var(--rule); }
+  .slot time { font-weight: 700; font-size: 1.25rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .slot b { display: block; font-weight: 700; font-size: 1.35rem; line-height: 1.15; }
+  .slot span { display: block; margin-top: 0.2rem; color: var(--soft); font-size: 1rem; }
+  .slot.main time, .slot.main b { font-size: clamp(1.7rem, 3vw, 2.6rem); font-weight: 800; font-stretch: 82%; text-transform: uppercase; letter-spacing: -0.015em; line-height: 1; }
+  .times .foot { margin-top: 1.4rem; color: var(--soft); }
+  .times .foot a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Watch */
+  .watch { background: var(--ink); color: var(--white); padding: clamp(64px, 9vw, 130px) 0; }
+  .watch-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+  .watch-head p { margin-top: 1rem; max-width: 32rem; color: #cfcabd; }
+  .watch-head .links { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+  /* The refresh script writes .video-frame and the .recent cards; keep these
+     class names if the markup here changes. */
+  .player { margin-top: 2.6rem; }
+  .video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
   .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .platforms { display: grid; gap: 1.8rem; align-content: center; }
-  .platform {
-    display: flex; align-items: center; gap: 1.1rem;
-    text-decoration: none; color: #fff;
+  .recent { margin-top: 4px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .vcard {
+    display: block; width: 100%; padding: 0 0 0.4rem; text-align: left; cursor: pointer;
+    background: none; border: 0; color: inherit; font: inherit;
   }
-  .platform-icon {
-    flex: none; width: 46px; height: 46px; border-radius: 10px;
-    display: grid; place-items: center;
-  }
-  .platform-icon svg { width: 22px; height: 22px; fill: #fff; }
-  .platform.yt .platform-icon { background: #ff0000; }
-  .platform.fb .platform-icon { background: #1877f2; }
-  .platform strong { display: block; font-size: 1rem; }
-  .platform:hover strong { text-decoration: underline; }
-  .platform span { font-size: 0.84rem; color: #a9b3c6; }
+  .vthumb { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
+  .vthumb img { width: 100%; height: 100%; object-fit: cover; }
+  .vthumb iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vplay { position: absolute; left: 0; bottom: 0; }
+  .vplay > span { display: grid; place-items: center; width: 48px; height: 48px; background: var(--gold); }
+  .vplay svg { width: 20px; height: 20px; fill: var(--ink); }
+  .vcard:hover .vplay > span, .vcard:focus-visible .vplay > span { background: var(--white); }
+  .vtitle { display: block; margin-top: 0.8rem; font-weight: 700; font-size: 1.1rem; line-height: 1.2; }
+  .vcard time { display: block; color: #cfcabd; font-size: 0.95rem; }
 
-  /* ---------- Ministries ---------- */
-  .ministry-grid {
-    margin-top: 2.5rem;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem;
-  }
-  .ministry {
-    padding: 1.6rem 0; border-top: 1px solid var(--line);
-  }
-  .ministry h3 { font-size: 1.2rem; font-weight: 600; color: var(--navy); }
-  .ministry p { margin-top: 0.35rem; font-size: 0.9rem; color: var(--ink-soft); }
+  /* Highlights: square flyer tiles */
+  .events { background: var(--paper); padding: clamp(64px, 9vw, 130px) 0; }
+  .events .intro { margin-top: 1rem; color: var(--soft); max-width: 34rem; }
+  .events .intro a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .flyers { margin-top: 2.6rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .flyer .sq { aspect-ratio: 1; overflow: hidden; background: var(--ink); }
+  .flyer img { width: 100%; height: 100%; object-fit: contain; }
+  .flyer b { display: block; margin-top: 0.9rem; font-weight: 700; font-size: 1.3rem; line-height: 1.15; }
+  .flyer span { display: block; color: var(--soft); font-size: 0.98rem; margin-top: 0.15rem; }
+  .flyer .txt { padding-right: 1.2rem; }
 
-  /* ---------- Visit ---------- */
-  .visit-grid {
-    margin-top: 3rem;
-    display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 3.5rem; align-items: start;
-  }
-  .visit-details { display: grid; gap: 1.4rem; }
-  .visit-row strong {
-    display: block; font-size: 0.75rem; font-weight: 600;
-    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
-    margin-bottom: 0.15rem;
-  }
-  .visit-row p, .visit-row a { color: var(--ink); font-size: 0.97rem; text-decoration: none; }
-  .visit-row a:hover { text-decoration: underline; }
-  .visit-cta { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 0.6rem; }
-  .btn-navy { background: var(--navy); color: #fff; }
-  .btn-navy:hover { background: var(--navy-dark); }
-  .btn-ghost { border: 1px solid var(--navy); color: var(--navy); }
-  .map-frame {
-    border-radius: 12px; overflow: hidden; min-height: 420px;
-  }
-  .map-frame iframe { width: 100%; height: 100%; min-height: 420px; border: 0; }
+  /* Ministries */
+  .ministries { padding: clamp(64px, 9vw, 130px) 0; }
+  .mlist { margin-top: 1.2rem; border-top: 3px solid var(--ink); }
+  .mrow { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: baseline; padding: 1.4rem 0 1.1rem; border-bottom: 1px solid var(--rule); }
+  .mrow h3 { font-weight: 800; font-stretch: 82%; text-transform: uppercase; letter-spacing: -0.015em; font-size: clamp(1.9rem, 4vw, 3.4rem); line-height: 0.95; }
+  .mrow p { color: #2a2823; max-width: 30rem; }
 
-  /* ---------- Footer ---------- */
-  footer {
-    background: var(--navy-dark); color: #a9b3c6;
-    padding: 3.5rem 0 2rem;
-  }
-  .footer-grid {
-    display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem;
-    padding-bottom: 2.4rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  .footer-logo { width: 56px; height: 56px; margin-bottom: 1rem; }
-  footer .footer-h {
-    color: #fff; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; margin-bottom: 1rem;
-  }
-  footer p, footer a { font-size: 0.88rem; color: #a9b3c6; text-decoration: none; }
-  footer a:hover { color: #fff; }
-  .footer-links { display: grid; gap: 0.5rem; }
-  .footer-social { display: flex; gap: 0.7rem; margin-top: 1.2rem; }
-  .footer-social a {
-    width: 38px; height: 38px; border-radius: 10px;
-    display: grid; place-items: center;
-    background: rgba(255, 255, 255, 0.08);
-  }
-  .footer-social a:hover { background: rgba(255, 255, 255, 0.16); }
-  .footer-social svg { width: 18px; height: 18px; fill: #fff; }
-  .copyright {
-    padding-top: 1.8rem; text-align: center; font-size: 0.78rem; color: #8b96aa;
-  }
-  /* Long enough to push the page wider than a phone once text scaling is on. */
-  a[href^="mailto:"] { overflow-wrap: anywhere; }
+  /* Visit: words on one half, map on the other */
+  .visit { display: grid; grid-template-columns: 1fr 1fr; background: var(--gold); }
+  .visit .text { padding: clamp(56px, 8vw, 120px) var(--edge); }
+  .visit h2 { font-size: clamp(3rem, 7vw, 6.4rem); }
+  .visit dl { margin-top: 2.4rem; display: grid; grid-template-columns: auto 1fr; gap: 0.55rem 1.6rem; font-size: 1.1rem; }
+  .visit dt { font-weight: 700; }
+  .visit .btns { margin-top: 2.2rem; display: flex; gap: 0.7rem; flex-wrap: wrap; }
+  .visit .map { min-height: 560px; position: relative; background: #ddd; }
+  .visit .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(1) contrast(1.05); }
 
-  /* ---------- Responsive ---------- */
-  @media (max-width: 900px) {
-    nav.links {
+  /* Footer */
+  footer { background: var(--ink); color: var(--white); padding: clamp(48px, 6vw, 90px) 0 28px; }
+  footer .big { font-size: clamp(3rem, 12.4vw, 12rem); color: var(--gold); }
+  footer .cols { margin-top: 3rem; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 3rem; color: #cfcabd; }
+  footer .cols b { display: block; color: var(--white); font-weight: 700; margin-bottom: 0.5rem; }
+  footer .cols a { display: block; }
+  footer .legal { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid rgba(255, 255, 255, 0.2); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.92rem; color: #a8a393; }
+
+  @media (max-width: 860px) {
+    body { font-size: 16px; }
+    header nav .links { display: none; }
+    header nav { gap: 0.9rem; }
+    .menu { display: block; }
+    header.open { background: var(--ink); }
+    header.open nav .links {
+      display: flex; flex-direction: column; gap: 0;
       position: absolute; top: 100%; left: 0; right: 0;
-      flex-direction: column; align-items: flex-start; gap: 0;
-      background: var(--navy-dark);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-      display: none; padding: 0.5rem 5%;
+      background: var(--ink); padding: 0.4rem var(--edge) 1.4rem;
     }
-    nav.links.open { display: flex; }
-    nav.links a:not(.btn) { padding: 0.85rem 0; width: 100%; }
-    nav.links .btn-live {
-      width: auto; align-self: flex-start;
-      padding: 0.7rem 1.5rem; margin: 0.7rem 0 1rem;
-    }
-    /* Centered on narrow screens: the hero and short section lead-ins.
-       Long body copy and scannable data (schedule, contact rows) stay left. */
-    /* Fill the first screen so the next section does not show as a band of
-       white under the photo. min-height only ever grows the hero. */
-    .hero {
-      min-height: calc(100vh - 76px);
-      min-height: calc(100svh - 76px);
-      display: grid; align-content: center;
-    }
-    .hero-meta { margin-top: 2.5rem; }
-    .hero h1, .verse-ref, .hero .sub { text-align: center; }
-    .hero h1, .hero .sub { margin-inline: auto; }
-    .hero-ctas { justify-content: center; }
-    .hero-meta { justify-content: center; text-align: center; gap: 2rem; }
-    .section-title { text-align: center; }
-    #services .section-intro,
-    #events .section-intro,
-    #watch .section-intro { text-align: center; margin-inline: auto; }
-    .nav-toggle { display: block; }
-    .about-grid, .pastor-grid, .watch-grid, .visit-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    header.open nav .links a { padding: 0.8rem 0; font-size: 1.25rem; border-bottom: 1px solid rgba(255, 255, 255, 0.15); }
+    .brand small { display: none; }
+    .hero-inner { grid-template-columns: 1fr; gap: 1.6rem; }
+    .hero h1 { font-size: clamp(4.4rem, 24vw, 9rem); }
+    .facts { grid-template-columns: 1fr 1fr; }
+    .facts > * { padding-block: 1.1rem 0.95rem; }
+    .facts > *:nth-child(3) { border-left: 0; }
+    .facts > *:nth-child(n+3) { border-top: 2px solid var(--ink); }
+    .about-grid, .day { grid-template-columns: 1fr; gap: 0.8rem; }
+    .about .cols { grid-template-columns: 1fr; gap: 2rem; margin-top: 2.2rem; }
+    .tiles { grid-template-columns: 1fr 1fr; }
+    .pastor, .visit { grid-template-columns: 1fr; }
+    .pastor .photo { min-height: 0; aspect-ratio: 1; }
+    .day > h3 { padding-top: 1.2rem; }
+    .slot { grid-template-columns: 1fr; gap: 0.15rem; padding: 1rem 0 0.9rem; }
+    .slot:first-of-type { padding-top: 0.4rem; }
     .recent { grid-template-columns: 1fr 1fr; }
-    .about-collage { grid-template-columns: 1fr 1fr; grid-template-rows: none; }
-    .about-collage > div { aspect-ratio: 4 / 3; }
-    .about-collage .collage-main { grid-column: 1 / 3; grid-row: auto; aspect-ratio: 16 / 10; }
-    .photo-band { padding: 4.5rem 0; }
-    .pastor-photo { max-width: 420px; }
-    .schedule-row { grid-template-columns: 1fr; gap: 0.3rem; }
-    .schedule-time { margin-top: 0.2rem; }
-    .event-grid { grid-template-columns: 1fr 1fr; }
-    .ministry-grid { grid-template-columns: 1fr; gap: 0; }
-    .footer-grid { grid-template-columns: 1fr; gap: 1.8rem; }
-    footer { padding-bottom: 3.5rem; }
-  }
-  @media (max-width: 560px) {
-    .brand img { width: 44px; height: 44px; }
-    .brand strong { font-size: 1.42rem; line-height: 1.15; }
-    .brand .brand-center { font-size: 0.78rem; }
-    .brand .brand-place { font-size: 0.62rem; }
-    .brand strong .brand-long { display: none; }
-  }
-  @media (max-width: 520px) {
-    .event-grid, .recent { grid-template-columns: 1fr; }
-    .hero { padding: 4.5rem 0 4rem; }
-    .hero-meta { gap: 1.6rem 2.5rem; }
+    .recent .vcard:last-child { display: none; }
+    .flyers { grid-template-columns: 1fr 1fr; }
+    .flyer:last-child { grid-column: 1 / -1; }
+    .flyer b { font-size: 1.1rem; }
+    .mrow { grid-template-columns: 1fr; gap: 0.4rem; }
+    .visit .map { min-height: 0; aspect-ratio: 1; }
+    footer .cols { grid-template-columns: 1fr; gap: 1.8rem; }
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home">
-      <img src="assets/ahim-logo.png" alt="AHIM Jesus Reigns logo">
-      <span class="brand-text">
-        <strong>Aron HaBrit<span class="brand-long"> International Ministries</span></strong>
-        <span class="brand-sub"><span class="brand-center">Jesus Reigns Worship Center</span><span class="brand-place"> · Laurel, MD</span></span>
-      </span>
-    </a>
-    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
-    <nav class="links" id="navlinks">
+<header id="top">
+  <a class="brand" href="#home">
+    <img src="assets/ahim-logo.png" alt="AHIM Jesus Reigns logo">
+    <span>Aron HaBrit<small>Jesus Reigns Worship Center</small></span>
+  </a>
+  <nav>
+    <div class="links" id="navlinks">
       <a href="#about">About</a>
-      <a href="#pastor">Our Pastor</a>
-      <a href="#services">Service Times</a>
-      <a href="#events">Highlights</a>
+      <a href="#pastor">Pastor</a>
+      <a href="#times">Gatherings</a>
+      <a href="#watch">Watch</a>
       <a href="#visit">Visit</a>
-      <a class="btn btn-gold btn-live" href="https://www.youtube.com/@AronHaBrit.International/live" target="_blank" rel="noopener">Watch Live</a>
-    </nav>
-  </div>
+    </div>
+    <a class="btn" href="https://www.youtube.com/@AronHaBrit.International/live" target="_blank" rel="noopener">Watch live</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  </nav>
 </header>
 
 <main id="home">
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-media" aria-hidden="true">
-      <img class="frame-a" src="assets/hero-photo.jpg" alt="">
-      <img class="frame-b" src="assets/hero-photo-2.jpg" alt="" loading="lazy">
+<section class="hero">
+  <img src="assets/worship-service.jpg" alt="The worship team leading the congregation at the Worship Center">
+  <div class="hero-inner">
+    <div>
+      <h1 class="huge">Jesus<br>Reigns</h1>
+      <p class="ml" lang="ml">യേശു വാഴുന്നു</p>
     </div>
-    <div class="container">
-      <h1>&ldquo;You shall also be a crown of glory in the hand of the LORD&rdquo;</h1>
-      <p class="verse-ref">Isaiah 62:3 &middot; our verse for the year</p>
-      <p class="sub">
-        A church family in Laurel, Maryland. Our services are in Malayalam and
-        English, and we sing in Tamil and Hindi too. Join us on Sundays, in
-        person or online.
-      </p>
-      <div class="hero-ctas">
-        <a class="btn btn-gold" href="#visit">Visit Us</a>
-        <a class="btn btn-outline" href="#watch">Watch Online</a>
-      </div>
-      <div class="hero-meta">
-        <div><strong>Sundays, 10:00 AM</strong>Worship Service</div>
-        <div><strong>116 St Marys Pl</strong>Laurel, MD 20707</div>
+    <div class="hero-side">
+      <p>A church family in Laurel, Maryland. Our services are in Malayalam and English, and we sing in Tamil and Hindi too.</p>
+      <div class="btns">
+        <a class="btn solid-white" href="#visit">Plan a visit
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+        <a class="btn" href="#watch">Watch online</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- About -->
-  <section id="about">
-    <div class="container about-grid">
+<section class="facts" aria-label="This week">
+  <div><b>Sunday 10:00 AM</b><span>Sunday Worship</span></div>
+  <div><b>Saturday 7:30 PM</b><span>Praise, Worship &amp; Healing</span></div>
+  <div><b>Friday 8:00 PM</b><span>Prayer Gathering</span></div>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=116+St+Marys+Pl,+Laurel,+MD+20707" target="_blank" rel="noopener"><b>116 St Marys Pl</b><span>Laurel, MD 20707. Get directions</span></a>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <p class="label">About our church</p>
+    <div>
+      <p class="lead">Aron HaBrit International Ministries was established in Laurel on October 10, 2016, as a revival church. Families from many backgrounds have made it their home in the years since.</p>
+      <div class="cols">
+        <p>Preaching is in Malayalam and English, and we sing in Tamil and Hindi as well. The children have Sunday School and an hour of their own during the service; everyone else worships together, one generation beside the next.</p>
+        <div>
+          <p>&ldquo;Aron HaBrit&rdquo; is Hebrew for the Ark of the Covenant, the place where God's presence dwelt among His people.</p>
+          <p class="scripture">&ldquo;Let them make Me a sanctuary, that I may dwell among them.&rdquo;</p>
+          <cite>Exodus 25:8</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tiles" aria-label="Photos">
+  <figure class="tile"><img src="assets/hero-photo.jpg" loading="lazy" alt="The congregation in worship" style="object-position: 62% center"><figcaption>Sunday morning</figcaption></figure>
+  <figure class="tile"><img src="assets/baptism.jpg" loading="lazy" alt="A believer being baptized in the river"><figcaption>Baptism day</figcaption></figure>
+  <figure class="tile"><img src="assets/band.jpg" loading="lazy" alt="The worship team singing" style="object-position: 48% center"><figcaption>Worship</figcaption></figure>
+  <figure class="tile"><img src="assets/fellowship.jpg" loading="lazy" alt="Musicians at a Christmas worship night" style="object-position: 30% center"><figcaption>Christmas worship night</figcaption></figure>
+</section>
+
+<section class="verse">
+  <div class="wrap">
+    <blockquote>&ldquo;You shall also be a crown of glory in the hand of the Lord.&rdquo;</blockquote>
+    <p>Isaiah 62:3. Our verse for the year</p>
+  </div>
+</section>
+
+<section class="pastor" id="pastor">
+  <div class="photo"><img src="assets/pastor-monish-stephen.jpg" loading="lazy" alt="Pastor Monish Stephen preaching at the Worship Center"></div>
+  <div class="text">
+    <p class="label">Our pastor</p>
+    <h2>Pastor Monish Stephen</h2>
+    <p class="role">Senior Pastor</p>
+    <p class="body">Pastor Monish Stephen leads Aron HaBrit International Ministries with a prophetic calling. His ministry is marked by healing, prophecy, and the interpretation of dreams and visions, and he preaches in Malayalam and English at our Sunday services and special meetings.</p>
+    <p class="body">Through the year, guest ministers such as Prophet Tijo Thomas and Pastor Shajan George join him for conferences and revival services.</p>
+  </div>
+</section>
+
+<section class="times" id="times">
+  <div class="wrap">
+    <h2 class="title">Gatherings</h2>
+    <div class="timetable">
+      <div class="day">
+        <h3>Sunday</h3>
+        <div>
+          <div class="slot"><time>9:00 – 10:00 AM</time><div><b>Sunday School</b><span>Bible lessons for the children, in the hour before the morning service.</span></div></div>
+          <div class="slot main"><time>10:00 AM</time><div><b>Sunday Worship</b><span>Until 2:00 PM. Worship, preaching, and Holy Communion in Malayalam and English, with songs in Tamil and Hindi.</span></div></div>
+          <div class="slot"><time>11:00 AM – 12:00 PM</time><div><b>Children's Church</b><span>Songs, games, art and craft, and snacks, while the morning service continues.</span></div></div>
+        </div>
+      </div>
+      <div class="day">
+        <h3>Saturday</h3>
+        <div><div class="slot"><time>7:30 – 9:30 PM</time><div><b>Praise, Worship &amp; Healing</b><span>An evening of praise and worship with a healing service.</span></div></div></div>
+      </div>
+      <div class="day">
+        <h3>Friday</h3>
+        <div><div class="slot"><time>8:00 PM</time><div><b>Prayer Gathering</b><span>Weekly prayer gathering at the church.</span></div></div></div>
+      </div>
+      <div class="day">
+        <h3>Tue &amp; Thu</h3>
+        <div><div class="slot"><time>8:30 PM</time><div><b>Online Prayer Meeting</b><span>Held virtually only. Join the prayer meeting from home.</span></div></div></div>
+      </div>
+    </div>
+    <p class="foot">Questions about timings? Call <a href="tel:+13015370790">+1 (301) 537-0790</a>, email <a href="mailto:aronhabrit.international@gmail.com">aronhabrit.international@gmail.com</a>, or message us on <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook</a>.</p>
+  </div>
+</section>
+
+<section class="watch" id="watch">
+  <div class="wrap">
+    <div class="watch-head">
       <div>
-        <h2 class="section-title reveal">About Our Church</h2>
-        <p class="section-intro">
-          Aron HaBrit International Ministries was established in Laurel on
-          October 10, 2016, as a revival church. Families from many backgrounds
-          have made it their home in the years since.
-        </p>
-        <p class="section-intro">
-          Preaching is in Malayalam and English, and we sing in Tamil and Hindi
-          as well. The children have Sunday School and an hour of their own
-          during the service; everyone else worships together, one generation
-          beside the next.
-        </p>
+        <h2 class="title">Watch</h2>
+        <p>Sunday services and special meetings are streamed on YouTube and Facebook.</p>
       </div>
-      <div class="name-card">
-        <h3>Our Name</h3>
-        <p>
-          &ldquo;Aron HaBrit&rdquo; is Hebrew for the Ark of the Covenant, the
-          place where God's presence dwelt among His people. It reflects our
-          desire to be a church built around the presence of God.
-        </p>
-        <div class="verse">
-          &ldquo;Let them make Me a sanctuary, that I may dwell among them.&rdquo;
-          <span>Exodus 25:8</span>
-        </div>
+      <div class="links">
+        <a class="btn" href="https://www.youtube.com/@AronHaBrit.International" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook</a>
       </div>
     </div>
-    <div class="container about-collage">
-      <div class="collage-main reveal">
-        <img src="assets/worship-service.jpg" alt="The worship team leading the congregation at the Worship Center" loading="lazy">
-        <span class="collage-cap">Sunday worship at the Worship Center</span>
-      </div>
-      <div class="reveal">
-        <img src="assets/baptism.jpg" alt="A believer being baptized in the river" loading="lazy">
-        <span class="collage-cap">Baptism day</span>
-      </div>
-      <div class="reveal">
-        <img src="assets/fellowship.jpg" alt="Musicians playing guitar and djembe at a Christmas worship night" loading="lazy">
-        <span class="collage-cap">Christmas worship night</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pastor -->
-  <section id="pastor" class="band-alt">
-    <div class="container pastor-grid">
-      <div class="pastor-photo reveal">
-        <img src="assets/pastor-monish-stephen.jpg" alt="Pastor Monish Stephen preaching at the Worship Center">
-      </div>
-      <div>
-        <h2 class="section-title reveal">Our Pastor</h2>
-        <p class="pastor-name">Pastor Monish Stephen <span class="pastor-role">· Senior Pastor</span></p>
-        <p class="section-intro">
-          Pastor Monish Stephen leads Aron HaBrit International Ministries with
-          a prophetic calling. His ministry is marked by healing, prophecy, and
-          the interpretation of dreams and visions, and he preaches in Malayalam
-          and English at our Sunday services and special meetings.
-        </p>
-        <p class="section-intro">
-          Through the year, guest ministers such as Prophet Tijo Thomas and
-          Pastor Shajan George join him for conferences and revival services.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Service Times -->
-  <section id="services">
-    <div class="container">
-      <h2 class="section-title reveal">Service Times</h2>
-      <p class="section-intro">
-        Our main gathering is on Sunday morning, with services and prayer
-        meetings through the week.
-      </p>
-      <div class="schedule">
-        <div class="reveal schedule-row">
-          <div class="schedule-day">Every Sunday</div>
-          <div>
-            <div class="schedule-name">Sunday School</div>
-            <p class="schedule-note">Bible lessons for the children, in the hour before the morning service.</p>
-          </div>
-          <div class="schedule-time">9:00 – 10:00 AM</div>
-        </div>
-        <div class="reveal schedule-row main">
-          <div class="schedule-day">Every Sunday</div>
-          <div>
-            <div class="schedule-name">Sunday Worship</div>
-            <p class="schedule-note">Worship, preaching, and Holy Communion in Malayalam and English, with songs in Tamil and Hindi.</p>
-          </div>
-          <div class="schedule-time">10:00 AM – 2:00 PM</div>
-        </div>
-        <div class="reveal schedule-row">
-          <div class="schedule-day">Every Sunday</div>
-          <div>
-            <div class="schedule-name">Children's Church</div>
-            <p class="schedule-note">Songs, games, art and craft, and snacks, while the morning service continues.</p>
-          </div>
-          <div class="schedule-time">11:00 AM – 12:00 PM</div>
-        </div>
-        <div class="reveal schedule-row">
-          <div class="schedule-day">Every Saturday</div>
-          <div>
-            <div class="schedule-name">Praise, Worship &amp; Healing</div>
-            <p class="schedule-note">An evening of praise and worship with a healing service.</p>
-          </div>
-          <div class="schedule-time">7:30 – 9:30 PM</div>
-        </div>
-        <div class="reveal schedule-row">
-          <div class="schedule-day">Every Friday</div>
-          <div>
-            <div class="schedule-name">Prayer Gathering</div>
-            <p class="schedule-note">Weekly prayer gathering at the church.</p>
-          </div>
-          <div class="schedule-time">8:00 PM</div>
-        </div>
-        <div class="reveal schedule-row">
-          <div class="schedule-day">Tuesday &amp; Thursday</div>
-          <div>
-            <div class="schedule-name">Online Prayer Meeting</div>
-            <p class="schedule-note">Held virtually only. Join the prayer meeting from home.</p>
-          </div>
-          <div class="schedule-time">8:30 PM</div>
-        </div>
-      </div>
-      <p class="schedule-foot">
-        Questions about timings? Call
-        <a href="tel:+13015370790">+1 (301) 537-0790</a>, email
-        <a href="mailto:aronhabrit.international@gmail.com">aronhabrit.international@gmail.com</a>,
-        or message us on <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- Events -->
-  <section id="events" class="band-alt">
-    <div class="container">
-      <h2 class="section-title reveal">Highlights from 2026</h2>
-      <p class="section-intro">
-        Moments from this year's gatherings. Upcoming events are announced on our
-        <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener" style="color: var(--gold-dark); font-weight: 600;">Facebook page</a>.
-      </p>
-      <div class="event-grid">
-        <div class="event reveal">
-          <a class="flyer" href="assets/events/21-days-fasting.jpg" target="_blank" rel="noopener">
-            <img src="assets/events/21-days-fasting.jpg" alt="21 Days Fasting Prayer flyer" loading="lazy">
-          </a>
-          <div class="date">June 2026</div>
-          <h3>21 Days Fasting Prayer</h3>
-          <p>Twenty-one days of continuous praise and worship, healing, deliverance and prophetic impartation, led by Pastor Monish Stephen.</p>
-        </div>
-        <div class="event reveal">
-          <a class="flyer" href="assets/events/prophetical-sunday.jpg" target="_blank" rel="noopener">
-            <img src="assets/events/prophetical-sunday.jpg" alt="Glorious Prophetical Sunday flyer" loading="lazy">
-          </a>
-          <div class="date">June 28, 2026</div>
-          <h3>Glorious Prophetical Sunday</h3>
-          <p>A prophetic Sunday service with Pastor Monish Stephen and guest minister Prophet Tijo Thomas, 10:00 AM.</p>
-        </div>
-        <div class="event reveal">
-          <a class="flyer" href="assets/events/deliverance-conference.jpg" target="_blank" rel="noopener">
-            <img src="assets/events/deliverance-conference.jpg" alt="Glorious Deliverance Conference flyer" loading="lazy">
-          </a>
-          <div class="date">August 8–9, 2026</div>
-          <h3>Glorious Deliverance Conference</h3>
-          <p>Two days of teaching and prayer with guest minister Pastor Shajan George, on Saturday at 8:00 PM and Sunday at 10:00 AM. Everyone is welcome; prayer is offered, never imposed.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Watch Online -->
-  <section id="watch" class="watch">
-    <div class="container">
-      <h2 class="section-title reveal">Watch Online</h2>
-      <p class="section-intro">
-        Sunday services and special meetings are streamed on YouTube and Facebook.
-      </p>
-      <div class="watch-grid">
+    <div class="player">
         <!-- videos:featured:start -->
         <div class="video-frame">
           <iframe
@@ -776,27 +436,7 @@
             allowfullscreen loading="lazy"></iframe>
         </div>
         <!-- videos:featured:end -->
-        <div class="platforms">
-          <a class="platform yt" href="https://www.youtube.com/@AronHaBrit.International" target="_blank" rel="noopener">
-            <span class="platform-icon">
-              <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
-            </span>
-            <span>
-              <strong>YouTube</strong>
-              <span>Live streams and full services</span>
-            </span>
-          </a>
-          <a class="platform fb" href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">
-            <span class="platform-icon">
-              <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg>
-            </span>
-            <span>
-              <strong>Facebook</strong>
-              <span>Announcements and updates</span>
-            </span>
-          </a>
-        </div>
-      </div>
+    </div>
       <!-- videos:recent:start -->
       <div class="recent">
         <button class="vcard reveal" type="button" data-video="9YgWwSqbCpg" aria-label="Play: Sunday Service, November 15">
@@ -826,150 +466,86 @@
       </div>
       <!-- videos:recent:end -->
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Ministries -->
-  <section id="ministries">
-    <div class="container">
-      <h2 class="section-title reveal">Ministries</h2>
-      <div class="ministry-grid">
-        <div class="ministry reveal">
-          <h3>Worship</h3>
-          <p>The worship team leads songs in Malayalam, English, Tamil, and Hindi every Sunday.</p>
-        </div>
-        <div class="ministry reveal">
-          <h3>Children</h3>
-          <p>Sunday School at 9:00 AM, then songs, games, art and craft during the service.</p>
-        </div>
-        <div class="ministry reveal">
-          <h3>Youth</h3>
-          <p>Bible study and fellowship for young people and young adults.</p>
-        </div>
-        <div class="ministry reveal">
-          <h3>Prayer &amp; Outreach</h3>
-          <p>Intercessory prayer and service to the Laurel community.</p>
-        </div>
-      </div>
+<section class="events" id="events">
+  <div class="wrap">
+    <h2 class="title">2026 Highlights</h2>
+    <p class="intro">Moments from this year's gatherings. Upcoming events are announced on our <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook page</a>.</p>
+    <div class="flyers">
+      <a class="flyer" href="assets/events/21-days-fasting.jpg" target="_blank" rel="noopener"><div class="sq"><img src="assets/events/21-days-fasting.jpg" loading="lazy" alt="21 Days Fasting Prayer flyer"></div><div class="txt"><b>21 Days Fasting Prayer</b><span>June 2026</span></div></a>
+      <a class="flyer" href="assets/events/prophetical-sunday.jpg" target="_blank" rel="noopener"><div class="sq"><img src="assets/events/prophetical-sunday.jpg" loading="lazy" alt="Glorious Prophetical Sunday flyer"></div><div class="txt"><b>Glorious Prophetical Sunday</b><span>June 28, 2026</span></div></a>
+      <a class="flyer" href="assets/events/deliverance-conference.jpg" target="_blank" rel="noopener"><div class="sq"><img src="assets/events/deliverance-conference.jpg" loading="lazy" alt="Glorious Deliverance Conference flyer"></div><div class="txt"><b>Glorious Deliverance Conference</b><span>August 8–9, 2026</span></div></a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Photo band -->
-  <section class="photo-band" aria-label="Invitation to visit">
-    <div class="container">
-      <h2>Come, worship with us</h2>
-      <p>Sundays 10:00 AM &middot; 116 St Marys Pl, Laurel, MD</p>
-      <a class="btn btn-gold" href="#visit">Plan Your Visit</a>
+<section class="ministries" id="ministries">
+  <div class="wrap">
+    <p class="label">Ministries</p>
+    <div class="mlist">
+      <div class="mrow"><h3>Worship</h3><p>The worship team leads songs in Malayalam, English, Tamil, and Hindi every Sunday.</p></div>
+      <div class="mrow"><h3>Children</h3><p>Sunday School at 9:00 AM, then songs, games, art and craft during the service.</p></div>
+      <div class="mrow"><h3>Youth</h3><p>Bible study and fellowship for young people and young adults.</p></div>
+      <div class="mrow"><h3>Prayer &amp; Outreach</h3><p>Intercessory prayer and service to the Laurel community.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Visit -->
-  <section id="visit" class="band-alt">
-    <div class="container">
-      <h2 class="section-title reveal">Visit Us</h2>
-      <div class="visit-grid">
-        <div class="visit-details">
-          <div class="visit-row">
-            <strong>Address</strong>
-            <p>116 St Marys Pl, Laurel, MD 20707</p>
-          </div>
-          <div class="visit-row">
-            <strong>Sunday Worship</strong>
-            <p>10:00 AM – 2:00 PM, Malayalam &amp; English</p>
-          </div>
-          <div class="visit-row">
-            <strong>Saturday Service</strong>
-            <p>7:30 – 9:30 PM, Praise, Worship &amp; Healing</p>
-          </div>
-          <div class="visit-row">
-            <strong>Phone</strong>
-            <a href="tel:+13015370790">+1 (301) 537-0790</a>
-          </div>
-          <div class="visit-row">
-            <strong>Email</strong>
-            <a href="mailto:aronhabrit.international@gmail.com">aronhabrit.international@gmail.com</a>
-          </div>
-          <div class="visit-cta">
-            <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=116+St+Marys+Pl,+Laurel,+MD+20707" target="_blank" rel="noopener">Get Directions</a>
-            <a class="btn btn-ghost" href="mailto:aronhabrit.international@gmail.com">Email Us</a>
-          </div>
-        </div>
-        <div class="map-frame">
-          <iframe
-            src="https://www.google.com/maps?q=116+St+Marys+Pl,+Laurel,+MD+20707&output=embed"
-            title="Map to Aron HaBrit Jesus Reigns Worship Center"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-      </div>
+<section class="visit" id="visit">
+  <div class="text">
+    <h2 class="huge">Come,<br>worship<br>with us</h2>
+    <dl>
+      <dt>Where</dt><dd>116 St Marys Pl, Laurel, MD 20707</dd>
+      <dt>Sunday</dt><dd>10:00 AM – 2:00 PM, Malayalam &amp; English</dd>
+      <dt>Saturday</dt><dd>7:30 – 9:30 PM, Praise, Worship &amp; Healing</dd>
+      <dt>Phone</dt><dd><a href="tel:+13015370790">+1 (301) 537-0790</a></dd>
+    </dl>
+    <div class="btns">
+      <a class="btn solid-ink" href="https://www.google.com/maps/dir/?api=1&amp;destination=116+St+Marys+Pl,+Laurel,+MD+20707" target="_blank" rel="noopener">Get directions
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a class="btn" href="mailto:aronhabrit.international@gmail.com">Email us</a>
     </div>
-  </section>
+  </div>
+  <div class="map">
+    <iframe src="https://www.google.com/maps?q=116+St+Marys+Pl,+Laurel,+MD+20707&output=embed" title="Map to Aron HaBrit Jesus Reigns Worship Center" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <img class="footer-logo" src="assets/ahim-logo.png" alt="" width="56" height="56">
-        <div class="footer-h">Aron HaBrit International Ministries</div>
-        <p>
-          Jesus Reigns Worship Center. A church family in Laurel, Maryland
-          with services in Malayalam and English and songs in Tamil and
-          Hindi. Established October 10, 2016.
-        </p>
-        <div class="footer-social">
-          <a href="https://www.youtube.com/@AronHaBrit.International" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg>
-          </a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-h">Links</div>
-        <div class="footer-links">
-          <a href="#about">About</a>
-          <a href="#pastor">Our Pastor</a>
-          <a href="#services">Service Times</a>
-          <a href="#events">Highlights</a>
-          <a href="#watch">Watch Online</a>
-          <a href="#ministries">Ministries</a>
-          <a href="#visit">Visit</a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-h">Contact</div>
-        <div class="footer-links">
-          <a href="https://www.google.com/maps/dir/?api=1&destination=116+St+Marys+Pl,+Laurel,+MD+20707" target="_blank" rel="noopener">116 St Marys Pl, Laurel, MD 20707</a>
-          <a href="tel:+13015370790">+1 (301) 537-0790</a>
-          <a href="mailto:aronhabrit.international@gmail.com">aronhabrit.international@gmail.com</a>
-          <a href="https://www.youtube.com/@AronHaBrit.International" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook</a>
-        </div>
-      </div>
+  <div class="wrap">
+    <p class="huge big">Jesus Reigns</p>
+    <div class="cols">
+      <div><b>Aron HaBrit International Ministries</b>Jesus Reigns Worship Center. A church family in Laurel, Maryland. Established October 10, 2016.</div>
+      <div><b>Visit</b><a href="https://www.google.com/maps/dir/?api=1&amp;destination=116+St+Marys+Pl,+Laurel,+MD+20707" target="_blank" rel="noopener">116 St Marys Pl, Laurel, MD 20707</a><a href="tel:+13015370790">+1 (301) 537-0790</a><a href="mailto:aronhabrit.international@gmail.com">aronhabrit.international@gmail.com</a></div>
+      <div><b>Follow</b><a href="https://www.youtube.com/@AronHaBrit.International" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/AronHaBrit.International/" target="_blank" rel="noopener">Facebook</a></div>
     </div>
-    <p class="copyright">© <span id="year">2026</span> Aron HaBrit International Ministries. All rights reserved.</p>
+    <div class="legal"><span>© <span id="year">2026</span> Aron HaBrit International Ministries</span><span>ahimchurch.org</span></div>
   </div>
 </footer>
 
 <script>
-  document.documentElement.classList.add('js');
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Reveal sections as they scroll into view (once each).
+  // Phone menu.
   (function () {
-    var els = document.querySelectorAll('.reveal');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce || !('IntersectionObserver' in window)) {
-      els.forEach(function (el) { el.classList.add('in'); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    var header = document.getElementById('top');
+    var button = header.querySelector('.menu');
+    button.addEventListener('click', function () {
+      var open = header.classList.toggle('open');
+      button.setAttribute('aria-expanded', open ? 'true' : 'false');
+      button.textContent = open ? 'Close' : 'Menu';
+    });
+    header.querySelectorAll('#navlinks a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        header.classList.remove('open');
+        button.setAttribute('aria-expanded', 'false');
+        button.textContent = 'Menu';
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    els.forEach(function (el) { io.observe(el); });
+    });
   })();
 
   // Recent service cards load their video only when clicked.
@@ -985,11 +561,6 @@
       f.allowFullscreen = true;
       thumb.innerHTML = '';
       thumb.appendChild(f);
-    });
-  });
-  document.querySelectorAll('#navlinks a').forEach(function (link) {
-    link.addEventListener('click', function () {
-      document.getElementById('navlinks').classList.remove('open');
     });
   });
 </script>
