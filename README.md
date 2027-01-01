@@ -5,7 +5,7 @@ A modern, mobile-friendly, single-page website for **Aron HaBrit International M
 ## What's included
 
 - **`index.html`**: the entire site (HTML, CSS, and a few lines of JavaScript in one file; no build step, no dependencies).
-  - Hero led by the church's verse (Isaiah 62:3), with service time and location at a glance
+  - The church's theme and verse for the year (2027: Ephesians 1:18)
   - About section (church story and values)
   - Our Pastor section (Pastor Monish Stephen)
   - Service times (Sunday Worship, Saturday healing service, Friday prayer gathering, Tuesday/Thursday online prayer)
@@ -21,7 +21,7 @@ Everything lives in `index.html`. Open it in any text editor:
 
 - **Service times**: search for `Service Times` and edit the `schedule-row` blocks.
 - **Events**: each event is an `event` block; drop a new flyer image into `assets/events/` and copy one of the existing blocks.
-- **The verse in the hero**: search for `Isaiah 62:3` and update the quote and reference when the church's verse changes.
+- **The verse for the year**: search for `Ephesians 1:18` and update the theme line, quote and reference when the church's verse changes.
 - **Contact email / address**: search for `aronhabrit.international@gmail.com` or `116 St Marys Pl` and update everywhere they appear.
 - **Service videos**: these look after themselves. See *Service videos update themselves* below.
 - **Watch Live button**: points at `https://www.youtube.com/@AronHaBrit.International/live`, which YouTube sends straight to the current broadcast when the church is streaming.
